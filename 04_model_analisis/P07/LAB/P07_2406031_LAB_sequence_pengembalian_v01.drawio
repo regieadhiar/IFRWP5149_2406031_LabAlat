@@ -1,0 +1,107 @@
+<mxfile host="65bd71144e">
+    <diagram id="P07_2406031_LAB_sequence_pengembalian_v01" name="Sequence Diagram LAB-UC11 Catat Pengembalian Peralatan">
+        <mxGraphModel dx="6257" dy="4474" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1491" pageHeight="1451" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p07-5" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#666666;endSize=9;dashed=1;endArrow=none;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="72" y="132" as="sourcePoint"/>
+                        <mxPoint x="72" y="1411" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p07-7" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#666666;endSize=9;dashed=1;endArrow=none;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="492" y="132" as="sourcePoint"/>
+                        <mxPoint x="492" y="1411" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p07-9" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#666666;endSize=9;dashed=1;endArrow=none;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="855" y="132" as="sourcePoint"/>
+                        <mxPoint x="855" y="1411" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p07-11" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#666666;endSize=9;dashed=1;endArrow=none;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1105" y="132" as="sourcePoint"/>
+                        <mxPoint x="1105" y="1411" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="p07-13" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#666666;endSize=9;dashed=1;endArrow=none;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1355" y="132" as="sourcePoint"/>
+                        <mxPoint x="1355" y="1411" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-17" edge="1" parent="1" source="5mhMrl8QCiO2fCYq1F61-7" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="5mhMrl8QCiO2fCYq1F61-11" value="">
+                    <mxGeometry relative="1" x="-0.3094" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="829.5" y="190"/>
+                        </Array>
+                        <mxPoint x="531.5" y="190" as="sourcePoint"/>
+                        <mxPoint x="944.5" y="190" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-18" connectable="0" parent="5mhMrl8QCiO2fCYq1F61-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="2. cariPeminjamanAktif(idPeminjaman)&amp;nbsp;" vertex="1">
+                    <mxGeometry relative="1" x="-0.3294" as="geometry">
+                        <mxPoint y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#ffe6cc;strokeColor=light-dark(#000000, #996500);" value="Petugas Laboratorium" vertex="1">
+                    <mxGeometry height="570" width="100" x="55" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":Sistem Peminjaman" vertex="1">
+                    <mxGeometry height="570" width="100" x="473" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-7" parent="5mhMrl8QCiO2fCYq1F61-6" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+                    <mxGeometry height="140" width="10" x="45" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":Pengembalian" vertex="1">
+                    <mxGeometry height="570" width="100" x="836" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-9" parent="5mhMrl8QCiO2fCYq1F61-8" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="45" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":Peminjaman" vertex="1">
+                    <mxGeometry height="570" width="100" x="1086" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-11" parent="5mhMrl8QCiO2fCYq1F61-10" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="45" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":Peralatan" vertex="1">
+                    <mxGeometry height="570" width="100" x="1336" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-13" parent="5mhMrl8QCiO2fCYq1F61-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="45" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-14" edge="1" parent="1" source="5mhMrl8QCiO2fCYq1F61-2" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;" target="5mhMrl8QCiO2fCYq1F61-7" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="311.25" y="180"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-16" connectable="0" parent="5mhMrl8QCiO2fCYq1F61-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1. membuka fungsi Catat Pengembalian Peralatan" vertex="1">
+                    <mxGeometry relative="1" x="-0.0244" as="geometry">
+                        <mxPoint y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-20" edge="1" parent="1" style="edgeStyle=sequenceEdgeStyle;html=1;libavoidRouting=0;curved=0;rounded=0;endArrow=none;endFill=0;startArrow=open;startFill=0;dashed=1;" target="5mhMrl8QCiO2fCYq1F61-11" value="">
+                    <mxGeometry relative="1" x="-0.3134" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="829.5" y="220"/>
+                        </Array>
+                        <mxPoint x="528" y="220" as="sourcePoint"/>
+                        <mxPoint x="1127.5" y="220" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5mhMrl8QCiO2fCYq1F61-21" connectable="0" parent="5mhMrl8QCiO2fCYq1F61-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="data peminjaman aktif" vertex="1">
+                    <mxGeometry relative="1" x="-0.3333" as="geometry">
+                        <mxPoint y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
