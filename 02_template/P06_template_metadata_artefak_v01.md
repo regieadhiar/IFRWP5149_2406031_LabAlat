@@ -1,6 +1,6 @@
 ID artefak          : P06
 Judul               : ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS
-Pertemuan           : 05
+Pertemuan           : 06
 Sumber kebutuhan    : Modul
 Jenis/status        : Activity Diagram
 Kakas               : draw.io
