@@ -1,0 +1,270 @@
+<mxfile host="65bd71144e">
+    <diagram id="5Xw3V39QF2ANNGLWEwbI" name="Page-1">
+        <mxGraphModel dx="1138" dy="274" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-30" parent="1" style="shape=folder;fontStyle=1;tabWidth=180;tabHeight=20;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Sistem Informasi Akademik" vertex="1">
+                    <mxGeometry height="1020" width="790" x="30" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-31" parent="Hcwe1yLFcemAXLJjhqTS-30" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;movable=0;resizable=0;rotatable=0;editable=0;locked=1;" value="" vertex="1">
+                    <mxGeometry height="714" relative="1" width="790" as="geometry">
+                        <mxPoint y="30" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-1" parent="Hcwe1yLFcemAXLJjhqTS-30" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="193" width="390" x="20" y="120" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-2" parent="Hcwe1yLFcemAXLJjhqTS-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nilai: Double&lt;div&gt;- statusPublikasi: StatusPublikasi&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="55" width="390" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-3" parent="Hcwe1yLFcemAXLJjhqTS-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="390" y="81" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-4" parent="Hcwe1yLFcemAXLJjhqTS-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ inputNilai(): void&lt;div&gt;+ publikasikan(): void&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="41" width="390" y="89" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-8" parent="Hcwe1yLFcemAXLJjhqTS-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="390" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-7" parent="Hcwe1yLFcemAXLJjhqTS-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;{statusPublikasi = DRAFT saat input, TERPUBLIKASI setelah disahkan}&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="55" width="390" y="138" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-33" edge="1" parent="Hcwe1yLFcemAXLJjhqTS-30" source="1tfogNMTA8aycp-WWEc--1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;endFill=0;rounded=0;curved=0;" target="Hcwe1yLFcemAXLJjhqTS-1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="440" y="217.8"/>
+                            <mxPoint x="440" y="217.8"/>
+                        </Array>
+                        <mxPoint x="260" y="180.0046341463415" as="sourcePoint"/>
+                        <mxPoint x="370" y="181.74853658536588" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-34" connectable="0" parent="Hcwe1yLFcemAXLJjhqTS-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="0.1099" as="geometry">
+                        <mxPoint x="68" y="-8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-35" connectable="0" parent="Hcwe1yLFcemAXLJjhqTS-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="-0.3429" as="geometry">
+                        <mxPoint x="-84" y="-8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-24" connectable="0" parent="Hcwe1yLFcemAXLJjhqTS-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="nilai milik mahasiswa" vertex="1">
+                    <mxGeometry relative="1" x="-0.0044" as="geometry">
+                        <mxPoint y="-18" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1tfogNMTA8aycp-WWEc--1" parent="Hcwe1yLFcemAXLJjhqTS-30" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="133.5" width="210" x="550" y="120" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="1tfogNMTA8aycp-WWEc--2" parent="1tfogNMTA8aycp-WWEc--1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- dataMahasiswa: String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="44" width="210" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="1tfogNMTA8aycp-WWEc--3" parent="1tfogNMTA8aycp-WWEc--1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="210" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="1tfogNMTA8aycp-WWEc--4" parent="1tfogNMTA8aycp-WWEc--1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ tambah(): void&lt;div&gt;+ ubah(): void&lt;/div&gt;&lt;div&gt;+ hapus(): void&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="55.5" width="210" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-13" parent="Hcwe1yLFcemAXLJjhqTS-30" style="fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;" value="" vertex="1">
+                    <mxGeometry height="74" width="200" x="210" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-14" parent="Hcwe1yLFcemAXLJjhqTS-13" style="html=1;align=center;spacing=0;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="20" width="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-15" parent="Hcwe1yLFcemAXLJjhqTS-13" style="html=1;align=center;spacing=0;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;fontStyle=1;" value="StatusPublikasi" vertex="1">
+                    <mxGeometry height="14" width="200" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-16" parent="Hcwe1yLFcemAXLJjhqTS-13" style="line;strokeWidth=0.25;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="200" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-17" parent="Hcwe1yLFcemAXLJjhqTS-13" style="html=1;align=left;spacing=0;spacingLeft=8;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;" value="Draft" vertex="1">
+                    <mxGeometry height="16" width="200" y="42" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-18" parent="Hcwe1yLFcemAXLJjhqTS-13" style="html=1;align=left;spacing=0;spacingLeft=8;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;" value="Terpublikasi" vertex="1">
+                    <mxGeometry height="16" width="200" y="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-40" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Civitas Akademika" vertex="1">
+                    <mxGeometry height="60" width="30" x="-670" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-41" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Civitas Akademika" vertex="1">
+                    <mxGeometry height="120" width="210" x="-350" y="137" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-42" parent="Hcwe1yLFcemAXLJjhqTS-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: integer&lt;div&gt;- nama String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="55" width="210" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-43" parent="Hcwe1yLFcemAXLJjhqTS-41" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="210" y="81" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-44" parent="Hcwe1yLFcemAXLJjhqTS-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ lihatKalenderAkademik(): void" vertex="1">
+                    <mxGeometry height="31" width="210" y="89" as="geometry"/>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-5" edge="1" parent="1" source="Hcwe1yLFcemAXLJjhqTS-46" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;curved=0;endArrow=none;endFill=0;" target="Hcwe1yLFcemAXLJjhqTS-1">
+                    <mxGeometry relative="1" x="0.0254" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-45" y="380.5"/>
+                            <mxPoint x="-45" y="250"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-6" connectable="0" parent="95VmQ4Xc1ml6Ip38sMaw-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="menginput nilai" vertex="1">
+                    <mxGeometry relative="1" x="-0.2837" y="3" as="geometry">
+                        <mxPoint y="-7" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-7" connectable="0" parent="95VmQ4Xc1ml6Ip38sMaw-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="-0.9698" y="-1" as="geometry">
+                        <mxPoint x="-3" y="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-8" connectable="0" parent="95VmQ4Xc1ml6Ip38sMaw-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.946" y="-1" as="geometry">
+                        <mxPoint x="-18" y="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-46" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Dosen" vertex="1">
+                    <mxGeometry height="81" width="210" x="-560" y="340" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-47" parent="Hcwe1yLFcemAXLJjhqTS-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nidn: integer&lt;/div&gt;&lt;div&gt;- nama: String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="55" width="210" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-1" edge="1" parent="1" source="Hcwe1yLFcemAXLJjhqTS-50" style="edgeStyle=orthogonalEdgeStyle;html=1;libavoidRouting=1;rounded=0;curved=0;endArrow=none;endFill=0;" target="Hcwe1yLFcemAXLJjhqTS-1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="245" y="60"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-2" connectable="0" parent="95VmQ4Xc1ml6Ip38sMaw-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="-0.7937" y="-1" as="geometry">
+                        <mxPoint x="-65" y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-3" connectable="0" parent="95VmQ4Xc1ml6Ip38sMaw-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 12px;&quot;&gt;melihat KHS (baca nilai terpublikasi)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="0.3395" as="geometry">
+                        <mxPoint x="-172" y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95VmQ4Xc1ml6Ip38sMaw-4" connectable="0" parent="95VmQ4Xc1ml6Ip38sMaw-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.9694" y="-1" as="geometry">
+                        <mxPoint x="13" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-50" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="107" width="210" x="-560" y="6.5" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-51" parent="Hcwe1yLFcemAXLJjhqTS-50" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- nim: integer&lt;/div&gt;&lt;div&gt;- nama: String&lt;/div&gt;&lt;div&gt;- prodi: String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="81" width="210" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-54" edge="1" parent="1" source="Hcwe1yLFcemAXLJjhqTS-51" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;rounded=0;curved=0;endArrow=block;endFill=0;" target="Hcwe1yLFcemAXLJjhqTS-41">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-55" edge="1" parent="1" source="Hcwe1yLFcemAXLJjhqTS-46" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;rounded=0;curved=0;endArrow=block;endFill=0;" target="Hcwe1yLFcemAXLJjhqTS-41">
+                    <mxGeometry relative="1" x="-0.0853" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-245" y="360"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-56" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Dosen" vertex="1">
+                    <mxGeometry height="60" width="30" x="-670" y="350.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-59" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="60" width="30" x="-670" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-26" connectable="0" parent="1" style="group" value="" vertex="1">
+                    <mxGeometry height="120" width="390" x="-560" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-8" parent="N6u1kGHjZ45RbM7IKxJk-26" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Dosen Wali" vertex="1">
+                    <mxGeometry height="60" width="30" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-17" parent="N6u1kGHjZ45RbM7IKxJk-26" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Dosen Wali" vertex="1">
+                    <mxGeometry height="120" width="240" x="150" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-18" parent="N6u1kGHjZ45RbM7IKxJk-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: integer&lt;div&gt;- nama: String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="55" width="240" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-19" parent="N6u1kGHjZ45RbM7IKxJk-17" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="240" y="81" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-20" parent="N6u1kGHjZ45RbM7IKxJk-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ lihatLaporanPeminjaman(): void" vertex="1">
+                    <mxGeometry height="31" width="240" y="89" as="geometry"/>
+                </mxCell>
+                <mxCell id="Hcwe1yLFcemAXLJjhqTS-60" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="60" width="30" x="-560" y="654" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-35" edge="1" parent="1" source="N6u1kGHjZ45RbM7IKxJk-13" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;curved=0;endArrow=none;endFill=0;" target="1tfogNMTA8aycp-WWEc--1">
+                    <mxGeometry relative="1" x="-0.0387" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="685" y="760"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-36" connectable="0" parent="N6u1kGHjZ45RbM7IKxJk-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1..*" vertex="1">
+                    <mxGeometry relative="1" x="-0.9861" y="1" as="geometry">
+                        <mxPoint y="-9" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-37" connectable="0" parent="N6u1kGHjZ45RbM7IKxJk-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="mengelola" vertex="1">
+                    <mxGeometry relative="1" x="-0.8269" as="geometry">
+                        <mxPoint y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-38" connectable="0" parent="N6u1kGHjZ45RbM7IKxJk-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.9843" as="geometry">
+                        <mxPoint x="15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-40" edge="1" parent="1" source="N6u1kGHjZ45RbM7IKxJk-13" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;curved=0;endArrow=none;endFill=0;" target="Hcwe1yLFcemAXLJjhqTS-1">
+                    <mxGeometry relative="1" x="0.0119" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="90" y="660"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-41" connectable="0" parent="N6u1kGHjZ45RbM7IKxJk-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..1" vertex="1">
+                    <mxGeometry relative="1" x="-0.8433" y="-2" as="geometry">
+                        <mxPoint x="-36" y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-42" connectable="0" parent="N6u1kGHjZ45RbM7IKxJk-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="mengesahkan" vertex="1">
+                    <mxGeometry relative="1" x="-0.7104" y="-2" as="geometry">
+                        <mxPoint x="15" y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-43" connectable="0" parent="N6u1kGHjZ45RbM7IKxJk-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.9761" as="geometry">
+                        <mxPoint x="10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-13" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="180" width="240" x="-410" y="620" as="geometry">
+                        <mxRectangle height="30" width="100" x="30" y="140" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-14" parent="N6u1kGHjZ45RbM7IKxJk-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: integer&lt;div&gt;- nama: String&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="55" width="240" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-15" parent="N6u1kGHjZ45RbM7IKxJk-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="240" y="81" as="geometry"/>
+                </mxCell>
+                <mxCell id="N6u1kGHjZ45RbM7IKxJk-16" parent="N6u1kGHjZ45RbM7IKxJk-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ kelolaDataMahasiswa(): void&lt;div&gt;+ sahkanNilai(): void&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="91" width="240" y="89" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
