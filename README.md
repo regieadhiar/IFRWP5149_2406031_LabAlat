@@ -10,3 +10,4 @@ Status Latihan  :
 - Pertemuan 7 Sequence Diagram: Interaksi Objek Berdasarkan Skenario dan Kandidat Class
 - Pertemuan 8 Class Diagram Desain: Dari Kebutuhan dan Skenario ke Model Desain
 - Pertemuan 9 Component Diagram: Dari Class dan Package ke Komponen Perangkat Lunak
+- Pertemuan 10 Deployment Diagram: Dari Komponen ke Lingkungan Implementasi
